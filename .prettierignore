@@ -1,0 +1,7 @@
+dist
+node_modules
+coverage
+package-lock.json
+
+# Config do Claude Code, não código do projeto
+.claude

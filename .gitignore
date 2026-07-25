@@ -1,0 +1,65 @@
+# Dependências
+node_modules
+
+# Build e cache
+dist
+dist-ssr
+coverage
+.vite
+*.tsbuildinfo
+*.local
+
+# ─────────────────────────────────────────────────────────────
+# Segredos — nada aqui pode ir para o repositório.
+# Só .env.example é versionado (contém placeholders, não valores).
+# ─────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# Chaves e certificados
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+*.crt
+*.cer
+
+# Credenciais de serviços
+.supabase
+supabase/.temp
+supabase/.branches
+service-account*.json
+gha-creds-*.json
+.npmrc
+.netrc
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Ferramentas locais
+.claude/settings.local.json
+
+# Editores e SO
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+desktop.ini
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

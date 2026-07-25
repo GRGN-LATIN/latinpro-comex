@@ -1,0 +1,20 @@
+# O Prettier deste projeto usa endOfLine: "lf". Sua config global do Git tem
+# core.autocrlf=true, que converteria tudo para CRLF no checkout e faria
+# `npm run format:check` falhar num clone novo. Estas regras mantêm LF na árvore
+# de trabalho, em qualquer máquina, independente da config global de quem clona.
+* text=auto eol=lf
+
+# Binários: nunca normalizar
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+*.xlsx binary
+
+# Não contar o lockfile nos diffs de review
+package-lock.json -diff linguist-generated
